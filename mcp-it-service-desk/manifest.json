@@ -1,0 +1,39 @@
+{
+  "manifest_version": "0.3",
+  "name": "it-service-desk-mcp",
+  "display_name": "IT Service Desk & Incident Triage MCP",
+  "version": "0.1.0",
+  "description": "Offline ITIL ticket triage, SLA breach calculator, and Google Workspace IT helpdesk runbook generator.",
+  "author": {
+    "name": "DeskWorks AI",
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp/tree/main/mcp-it-service-desk"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp"
+  },
+  "homepage": "https://github.com/qordjr2037-ctrl/8d-capa-mcp/tree/main/mcp-it-service-desk",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/it-service-desk-mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/it-service-desk-mcp.js"]
+    }
+  },
+  "tools": [
+    {
+      "name": "triage_it_ticket",
+      "description": "Classify an IT support ticket by category, ITIL P1-P4 priority, SLA targets, and routing queue."
+    },
+    {
+      "name": "calculate_sla_breach",
+      "description": "Calculate SLA remaining minutes, breach risk level, and escalation tier for an active IT ticket."
+    },
+    {
+      "name": "draft_it_runbook_reply",
+      "description": "Generate a user-facing IT helpdesk reply and internal Google Workspace / SSO diagnostic checklist."
+    }
+  ]
+}

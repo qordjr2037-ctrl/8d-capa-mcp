@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qordjr2037-ctrl/it-service-desk-mcp",
+  "title": "IT Service Desk & Incident Triage MCP",
+  "description": "Offline ITIL ticket triage, SLA breach calculator & Google Workspace runbook generator.",
+  "repository": {
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp",
+    "source": "github",
+    "subfolder": "mcp-it-service-desk"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/qordjr2037-ctrl/8d-capa-mcp/releases/download/it-service-desk-v0.1.0/it-service-desk-mcp-0.1.0.mcpb",
+      "fileSha256": "60783218aadbf6544ac108d0d8daa6db6c76d0599f7bc9bd5410f10a20f124a8",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

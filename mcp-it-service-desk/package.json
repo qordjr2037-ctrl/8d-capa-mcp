@@ -1,0 +1,26 @@
+{
+  "name": "it-service-desk-mcp",
+  "version": "0.1.0",
+  "description": "Offline zero-dependency MCP server for IT service desk ticket triage, ITIL SLA breach calculation, and Google Workspace runbook replies.",
+  "license": "MIT",
+  "author": "DeskWorks AI",
+  "type": "commonjs",
+  "bin": {
+    "it-service-desk-mcp": "bin/it-service-desk-mcp.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "it-service-desk",
+    "itil",
+    "incident-triage",
+    "sla",
+    "google-workspace",
+    "helpdesk"
+  ]
+}
