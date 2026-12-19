@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.qordjr2037-ctrl/8d-capa-mcp",
   "title": "8D CAPA & Nonconformance Report Generator (IATF 16949 / ISO 9001)",
-  "description": "Generate and audit IATF 16949 / ISO 9001 8D CAPA nonconformance reports, 5-Why root cause chains, and 6M Ishikawa checklists offline.",
+  "description": "Offline IATF 16949 / ISO 9001 8D CAPA nonconformance report, 5-Why root cause & Ishikawa tool.",
   "repository": {
     "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp",
     "source": "github"
