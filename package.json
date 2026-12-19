@@ -1,0 +1,51 @@
+{
+  "name": "8d-capa-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.qordjr2037-ctrl/8d-capa-mcp",
+  "description": "MCP server for manufacturing quality teams: generate and audit IATF 16949 / ISO 9001 8D CAPA nonconformance reports, 5-Why root cause chains, and 6M Ishikawa checklists offline.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "8d-report",
+    "8d",
+    "capa",
+    "nonconformance",
+    "ncr",
+    "iatf-16949",
+    "iso-9001",
+    "quality-management",
+    "root-cause",
+    "5-why",
+    "ishikawa",
+    "manufacturing",
+    "sop"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "DeskWorks AI"
+  },
+  "homepage": "https://github.com/qordjr2037-ctrl/8d-capa-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qordjr2037-ctrl/8d-capa-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp/issues"
+  },
+  "bin": {
+    "8d-capa-mcp": "bin/8d-capa-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
