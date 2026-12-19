@@ -10,9 +10,9 @@
   "version": "0.1.0",
   "packages": [
     {
-      "registryType": "npm",
-      "identifier": "8d-capa-mcp",
-      "version": "0.1.0",
+      "registryType": "mcpb",
+      "identifier": "https://github.com/qordjr2037-ctrl/8d-capa-mcp/releases/download/v0.1.0/8d-capa-mcp-0.1.0.mcpb",
+      "fileSha256": "6aee754be1d53e4fc8dedba8122497d6c755c01d4000e4dd9fcae20215fdb660",
       "transport": {
         "type": "stdio"
       }

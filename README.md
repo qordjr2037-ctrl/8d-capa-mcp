@@ -12,21 +12,27 @@ Connect it to **Claude Desktop, Cursor, Windsurf, or n8n** to generate and audit
 
 ## Quick Setup (Claude Desktop / Cursor)
 
+### Option 1: One-click MCPB Bundle (Claude Desktop)
+
+Download `8d-capa-mcp-0.1.0.mcpb` from [GitHub Releases](https://github.com/qordjr2037-ctrl/8d-capa-mcp/releases/latest) and drag it into Claude Desktop (Settings -> Extensions).
+
+### Option 2: Run Locally with Node.js (>=18)
+
+```bash
+git clone https://github.com/qordjr2037-ctrl/8d-capa-mcp.git
+```
+
+Then add to your MCP client config:
+
 ```json
 {
   "mcpServers": {
     "8d-capa": {
-      "command": "npx",
-      "args": ["-y", "8d-capa-mcp"]
+      "command": "node",
+      "args": ["/path/to/8d-capa-mcp/bin/8d-capa-mcp.js"]
     }
   }
 }
-```
-
-Or run directly:
-
-```bash
-npx -y 8d-capa-mcp
 ```
 
 No API keys, no network calls, zero runtime dependencies.

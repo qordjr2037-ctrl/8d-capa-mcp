@@ -1,0 +1,39 @@
+{
+  "manifest_version": "0.3",
+  "name": "8d-capa-mcp",
+  "display_name": "8D CAPA & Nonconformance Report Generator",
+  "version": "0.1.0",
+  "description": "Generate and audit IATF 16949 / ISO 9001 8D CAPA nonconformance reports, 5-Why root cause chains, and 6M Ishikawa checklists offline.",
+  "author": {
+    "name": "DeskWorks AI",
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp"
+  },
+  "homepage": "https://github.com/qordjr2037-ctrl/8d-capa-mcp",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/8d-capa-mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/8d-capa-mcp.js"]
+    }
+  },
+  "tools": [
+    {
+      "name": "generate_8d_report",
+      "description": "Generate a structured IATF 16949 / ISO 9001 8D CAPA nonconformance report (D1-D8)."
+    },
+    {
+      "name": "audit_8d_completeness",
+      "description": "Audit an existing 8D/CAPA draft against IATF 16949 / ISO 9001 D1-D8 criteria."
+    },
+    {
+      "name": "build_5why_ishikawa",
+      "description": "Build a 5-Why root cause chain and 6M Ishikawa investigation checklist."
+    }
+  ]
+}
