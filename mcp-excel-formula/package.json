@@ -1,0 +1,31 @@
+{
+  "name": "excel-formula-mcp",
+  "version": "0.1.0",
+  "description": "Offline Excel 365 & Google Sheets formula generator, auditor, and cross-platform converter MCP server.",
+  "main": "src/engine.js",
+  "bin": {
+    "excel-formula-mcp": "bin/excel-formula-mcp.js"
+  },
+  "scripts": {
+    "start": "node bin/excel-formula-mcp.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "excel",
+    "excel-formula",
+    "google-sheets",
+    "spreadsheet",
+    "xlookup",
+    "formula-audit",
+    "claude-desktop",
+    "cursor"
+  ],
+  "author": "DeskWorks AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/excel-formula-mcp"
+  }
+}

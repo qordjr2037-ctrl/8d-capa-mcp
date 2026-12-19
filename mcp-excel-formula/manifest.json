@@ -1,0 +1,41 @@
+{
+  "manifest_version": "0.3",
+  "name": "excel-formula-mcp",
+  "display_name": "Excel & Google Sheets Formula Generator, Auditor & Converter",
+  "version": "0.1.0",
+  "description": "Offline MCP server to generate Excel 365 & Google Sheets formulas, audit broken/slow/volatile formulas (0-100 score), and convert formulas across Excel and Google Sheets.",
+  "author": {
+    "name": "DeskWorks AI",
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp/tree/main/mcp-excel-formula"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp"
+  },
+  "homepage": "https://github.com/qordjr2037-ctrl/8d-capa-mcp/tree/main/mcp-excel-formula",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/excel-formula-mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/excel-formula-mcp.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "generate_excel_formula",
+      "description": "Generate ready-to-paste Excel 365 & Google Sheets formulas with pitfalls."
+    },
+    {
+      "name": "audit_excel_formula",
+      "description": "Audit spreadsheet formulas for errors, volatility, and compatibility (0-100 score)."
+    },
+    {
+      "name": "convert_excel_sheets_formula",
+      "description": "Convert formulas between Excel 365 and Google Sheets."
+    }
+  ]
+}

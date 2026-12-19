@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qordjr2037-ctrl/excel-formula-mcp",
+  "title": "Excel & Google Sheets Formula Generator, Auditor & Converter",
+  "description": "Offline Excel 365 & Google Sheets formula generator, 0-100 auditor, and cross-platform converter MCP.",
+  "repository": {
+    "url": "https://github.com/qordjr2037-ctrl/8d-capa-mcp",
+    "source": "github",
+    "subfolder": "mcp-excel-formula"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/qordjr2037-ctrl/8d-capa-mcp/releases/download/excel-formula-v0.1.0/excel-formula-mcp-0.1.0.mcpb",
+      "fileSha256": "df1bb03f31cebc85dd0a8d4b6550cf4b5bf33321b914729050ef18b46f98eef7",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
