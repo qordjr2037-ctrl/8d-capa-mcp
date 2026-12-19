@@ -1,6 +1,12 @@
 # 8d-capa-mcp
 
+[![8d-capa-mcp MCP server](https://glama.ai/mcp/servers/qordjr2037-ctrl/8d-capa-mcp/badges/score.svg)](https://glama.ai/mcp/servers/qordjr2037-ctrl/8d-capa-mcp)
+
 An offline, zero-dependency **Model Context Protocol (MCP) server** for manufacturing quality engineers and plant ops teams.
+
+## Glama MCP Server Listing
+
+View [8d-capa-mcp on Glama](https://glama.ai/mcp/servers/qordjr2037-ctrl/8d-capa-mcp) to browse all 3 tools, inspect its quality score, or test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
 
 Connect it to **Claude Code, Claude Desktop, Cursor, Windsurf, or n8n** to generate and audit **IATF 16949 / ISO 9001 8D CAPA nonconformance reports**, **5-Why root cause chains**, and **6M Ishikawa checklists** without sending shop-floor data to third-party APIs.
 
