@@ -2,6 +2,8 @@
 
 [![8d-capa-mcp MCP server](https://glama.ai/mcp/servers/qordjr2037-ctrl/8d-capa-mcp/badges/score.svg)](https://glama.ai/mcp/servers/qordjr2037-ctrl/8d-capa-mcp)
 
+> **Try Free Online (No Install):** [8D CAPA Report Generator & IATF 16949 Auditor](https://qordjr2037-ctrl.github.io/workflow-playbooks/8d-capa/) · **Need Print-Ready Station SOPs?** [Start LineDoc Free (2 Runs, No Card)](https://4eok.185.8.106.224.sslip.io/h/N104?utm_source=github-8d-capa)
+
 An offline, zero-dependency **Model Context Protocol (MCP) server** for manufacturing quality engineers and plant ops teams.
 
 ## Glama MCP Server Listing
